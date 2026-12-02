@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consegna Scratch | La slitta dei regali</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #eaf3ef; color: #173c36; font: 16px/1.48 system-ui, sans-serif }
+  main { max-width: 790px; margin: 2rem auto; padding: 2.4rem; background: #fff; border-top: 6px solid #ab3935 }
+  h1 { font: bold clamp(2.1rem, 5vw, 3.3rem)/1.07 Georgia, serif; margin: .25rem 0 1rem }
+  h2 { font-size: 1.15rem; margin: 1.3rem 0 .35rem; break-after: avoid }
+  p, ol, ul { margin: .45rem 0 }
+  li + li { margin-top: .33rem }
+  a { color: #215e52; text-underline-offset: .15em }
+  .meta { color: #97312d; font-weight: 750 }
+  .checks { padding-left: 1.4rem }
+  @media (max-width: 640px) { main { margin: 0; padding: 1.3rem } }
+  @page { size: A4; margin: 13mm }
+  @media print {
+    body { font-size: 10.5pt; background: #fff; color: #152c29 }
+    main { margin: 0; padding: 5mm 0 0; max-width: none }
+    h1 { font-size: 27pt }
+    h2 { margin-top: 10pt }
+    li { break-inside: avoid }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="meta">Scratch · Tempo massimo 90 minuti</p>
+  <h1>La slitta dei regali</h1>
+  <p>È la vigilia di Natale e i pacchi cadono sulla neve. Programma una slitta per <strong>consegnarne più possibile in 30 secondi</strong>.</p>
+
+  <h2>Da dove partire</h2>
+  <p>Estrai lo ZIP e carica <strong>La slitta dei regali - PARTENZA.sb3</strong> dal menu <strong>File</strong> di Scratch. Gli sprite, lo sfondo e le variabili <strong>Punti</strong>, <strong>Tempo</strong> e <strong>Carico</strong> sono già pronti. Trovi i PNG nella cartella <strong>Immagini</strong>.</p>
+
+  <h2>Cosa deve fare il gioco</h2>
+  <ol>
+    <li><strong>Avvio.</strong> Con la bandierina verde la slitta torna al centro in basso, senza carico. Il punteggio parte da <strong>0</strong> e il conto alla rovescia da <strong>30</strong>. I due valori restano visibili.</li>
+    <li><strong>Movimento.</strong> Le frecce ← e → spostano la slitta. La slitta resta sempre interamente visibile.</li>
+    <li><strong>Caduta.</strong> Crea cloni del regalo a intervalli casuali e falli partire dall’alto con una <strong>x casuale</strong>. Devono poter cadere più pacchi insieme, anche durante il trasporto. Elimina i cloni che arrivano in fondo.</li>
+    <li><strong>Trasporto e consegna.</strong> Solo una slitta vuota può raccogliere un regalo. Il pacco preso la segue e gli altri continuano a cadere. Premi <strong>↓</strong> nella zona del deposito a destra per guadagnare <strong>1 punto</strong> e liberare la slitta.</li>
+    <li><strong>Fine partita.</strong> A <strong>0 secondi</strong> ferma il gioco. Lascia visibile il totale delle consegne. Un pacco ancora a bordo vale 0 punti.</li>
+  </ol>
+
+  <h2>Come organizzare il tempo</h2>
+  <p><strong>10 min</strong> per partire · <strong>15 min</strong> per la slitta · <strong>20 min</strong> per i cloni · <strong>20 min</strong> per trasporto e consegna · <strong>15 min</strong> per il timer · <strong>10 min</strong> per le prove.</p>
+  <p><strong>Indizi.</strong> Per i cloni, parti da <strong>y = 160</strong> e attendi meno di un secondo tra due creazioni. Usa <strong>Carico = 0</strong> per slitta vuota e <strong>1</strong> per slitta piena. Per il trasporto, ripeti «vai a Slitta» e «cambia y di 23». Al deposito controlla <strong>x &gt; 155</strong> e <strong>↓</strong>. Per il conto alla rovescia, azzera il cronometro e arrotonda per eccesso la differenza tra 30 e il cronometro.</p>
+
+  <h2>Prima di consegnare</h2>
+  <ul class="checks">
+    <li>Quando hai un pacco a bordo, passa sotto un altro regalo. Deve continuare a cadere.</li>
+    <li>Prova ↓ lontano dal deposito. Poi consegna nel punto giusto e raccogli un altro pacco.</li>
+    <li>Verifica la fine a 0 e riavvia. Devono ripartire il tempo, il punteggio e la caduta dei pacchi.</li>
+  </ul>
+  <p>Salva con <strong>File → Salva sul tuo computer</strong> e consegna <strong>Cognome_Nome_Slitta.sb3</strong>.</p>
+  <p><strong>Bonus facoltativo.</strong> Se hai completato le prove, usa la barra spaziatrice per far fare un breve salto alla slitta. La slitta deve tornare alla quota di partenza prima di poter saltare di nuovo.</p>
+  <p><strong>Ripasso.</strong> <a href="https://www.schoolsin.it/muovere-uno-sprite-con-la-tastiera/">Muovere uno sprite con la tastiera</a> · <a href="https://www.schoolsin.it/acchiappa-la-neve/">Acchiappa la neve</a> · <a href="https://www.schoolsin.it/dino-chrome/">Dino Chrome (bonus)</a></p>
+</main>
+</body>
+</html>
